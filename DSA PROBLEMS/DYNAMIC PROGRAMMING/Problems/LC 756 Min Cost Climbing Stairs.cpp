@@ -16,7 +16,7 @@ class Solution {
     if (i== 1){
         return cost[1];
     }
-
+    
     // recursive relation
     return cost[i] + min(solve(i - 1, cost), solve(i - 2, cost));
    
